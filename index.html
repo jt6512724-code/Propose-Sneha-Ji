@@ -1,0 +1,101 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Propose Day ❤️</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+    body {
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+    }
+    .card {
+      background: rgba(255,255,255,0.15);
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+      padding: 40px 30px;
+      max-width: 420px;
+      text-align: center;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+    }
+    h1 { font-size: 2.2rem; margin-bottom: 15px; }
+    h2 { font-size: 1.4rem; margin-bottom: 20px; font-weight: 400; }
+    p {
+      font-size: 1.05rem;
+      line-height: 1.6;
+      margin-bottom: 30px;
+    }
+    .btns {
+      display: flex;
+      gap: 15px;
+      justify-content: center;
+      margin-top: 20px;
+    }
+    button {
+      padding: 12px 22px;
+      border-radius: 30px;
+      border: none;
+      cursor: pointer;
+      font-size: 1rem;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+    .yes {
+      background: #fff;
+      color: #ff4f81;
+    }
+    .yes:hover { transform: scale(1.1); }
+    .no {
+      background: rgba(255,255,255,0.3);
+      color: #fff;
+      position: relative;
+    }
+    .proposal{margin-top:25px;font-size:1.5rem;animation:pop 2s infinite;color:#fff;font-weight:600;}@keyframes pop{0%{transform:scale(1);}50%{transform:scale(1.15);}100%{transform:scale(1);}}.whatsapp{display:inline-block;margin-top:20px;padding:12px 22px;background:#25D366;color:white;border-radius:30px;text-decoration:none;font-weight:600;box-shadow:0 10px 20px rgba(0,0,0,0.3);}\.footer \{
+      margin-top: 25px;
+      font-size: 0.85rem;
+      opacity: 0.85;
+    }
+  </style>
+</head>
+<body>
+  <audio autoplay loop>
+    <source src="romantic-hindi.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+  <div class="card">
+    <h1>Happy Propose Day 💍</h1>
+    <h2>To my love, Sneha 💖</h2>
+    <p>
+      From the moment you came into my life, everything became more meaningful.
+      Your smile, your presence, your care -- I want all of it, today and always.
+    </p>
+    <p><strong>Will you be mine forever? ❤️</strong></p>
+    <div class="btns">
+      <button class="yes" onclick="yesClicked()">Yes 💖</button>
+      <button class="no" onmouseover="moveNo(this)">No 🙈</button>
+    </div>
+    <a class="whatsapp" href="https://wa.me/?text=Sneha%20❤️%20I%20have%20something%20special%20for%20you%20💍%20Check%20this%20out%20👇" target="_blank">Share on WhatsApp 💬</a>
+    <div class="proposal">💍 Will you marry me, Sneha? 💖</div>
+      <button class="yes" onclick="yesClicked()">Yes 💖</button>
+      <button class="no" onmouseover="moveNo(this)">No 🙈</button>
+    </div>
+    <div class="footer">Made with ❤️ just for you</div>
+  </div>  <script>
+    function yesClicked() {
+      document.body.innerHTML = `
+        <div style="text-align:center; color:white;">
+          <h1 style="font-size:3rem;">Yayyy! 🎉❤️</h1>
+          <p style="font-size:1.4rem; margin-top:15px;">You just made me the happiest person alive 💫</p>
+        </div>`;
+    }
+    function moveNo(btn) {
+      const x = Math.random() * 200 - 100;
+      const y = Math.random() * 200 - 100;
+      btn.style.transform = `translate(${x}px, ${y}px)`;
+    }
+  </script></body>
+</html>
